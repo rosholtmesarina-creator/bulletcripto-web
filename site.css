@@ -1,0 +1,53 @@
+/* Hallmark · shape: Letter (home) + Long Document (legal) · genre: editorial · theme: brand
+ * paper: oklch(9% 0.01 250) · accent: oklch(88% 0.2 160) · display: Nunito 900 · body: Nunito · hero: the target mark beside the headline · nav: wordmark only · footer: legal links and contact · signature: the neon target logo at full size beside «Cripto sin humo»
+ * axes: dark/rounded-sans/chromatic-green · posture: split · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P2 H2 E2 S2 R2 V1 · weakest: V, a provisional page with no photographs; the brand mark carries the hero */
+/* waive 38iii: the brand wordmark sets «Cripto» in green (manual de marca v1.1.1 §1); the hero headline repeats that one signature, once */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Nunito"; src: url("./fonts/Nunito-latin.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+
+:root { --display-weight: 900; }
+
+.nav { display: flex; align-items: center; justify-content: space-between; padding-block: var(--space-lg); }
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-sm); font-family: var(--font-display); font-weight: 900; font-size: var(--text-lg); text-decoration: none; color: var(--color-ink); }
+.wordmark img { width: 40px; height: 40px; }
+.wordmark b { font-weight: 900; }
+.wordmark span { color: var(--color-accent); }
+.wordmark:hover { color: var(--color-ink-2); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--gap-columns); align-items: center; min-height: calc(100svh - 120px); padding-block: var(--space-2xl); }
+.hero h1 span { color: var(--color-accent); }
+.hero .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.hero-mark { justify-self: center; width: min(100%, 420px); filter: drop-shadow(0 0 40px color-mix(in oklab, var(--color-accent) 35%, transparent)); }
+
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-weight: 800; text-decoration: none; border: 2px solid var(--color-accent); color: var(--color-ink); background: transparent; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: color-mix(in oklab, var(--color-accent) 14%, transparent); }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 85%, var(--color-ink)); }
+
+.notice { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--gap-columns); padding-block: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
+.notice h2 { color: var(--color-amber); font-size: var(--text-2xl); }
+.notice p { color: var(--color-ink-2); font-size: var(--text-lead); }
+
+.footer { display: flex; flex-wrap: wrap; gap: var(--space-lg); justify-content: space-between; padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); }
+.footer nav { display: flex; flex-wrap: wrap; gap: var(--space-lg); }
+.footer a { color: var(--color-ink-2); }
+.footer a:hover { color: var(--color-accent); }
+
+.doc { padding-block: var(--space-2xl) var(--section-gap-s); max-width: 72ch; }
+.doc h1 { font-size: var(--text-display-s); }
+.doc .meta { margin-top: var(--space-md); color: var(--color-muted); }
+.doc h2 { font-size: var(--text-xl); margin-top: var(--space-2xl); color: var(--color-accent); }
+.doc p, .doc li { margin-top: var(--space-md); color: var(--color-ink-2); line-height: 1.65; }
+.doc ul { padding-left: 1.2em; }
+.doc a { color: var(--color-accent); }
+
+@media (max-width: 60rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: auto; }
+  .hero-mark { order: -1; width: min(60%, 260px); }
+  .notice { grid-template-columns: minmax(0, 1fr); }
+}
