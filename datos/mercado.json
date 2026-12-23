@@ -1,0 +1,21 @@
+{
+ "generado": "2026-12-23T18:02:28+00:00",
+ "miedo_codicia": {
+  "valor": 10,
+  "clase": "Miedo extremo",
+  "fuente": "alternative.me",
+  "hora_iso": "2026-12-23T00:00:00+00:00"
+ },
+ "btc": {
+  "precio_usd": 46876,
+  "cambio_24h_pct": 4.1,
+  "desde_maximo_pct": -62.8,
+  "fuente": "CoinGecko",
+  "hora_iso": "2026-12-23T18:00:55.000Z"
+ },
+ "stablecoins": {
+  "total_usd": 280298577471.94025,
+  "fuente": "DefiLlama",
+  "hora_iso": "2026-12-23T18:02:31+00:00"
+ }
+}

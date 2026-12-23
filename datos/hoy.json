@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-23T18:02:28.559657+00:00",
+ "etf": {
+  "dia_musd": -216.0,
+  "mes_musd": -1900.0,
+  "fuente": "SoSoValue y Farside",
+  "hora": "21 dic",
+  "hora_iso": "2026-12-21T23:00:00-05:00",
+  "origen": "produccion\\diario\\2026-12-23\\short_1\\datos.json"
+ },
+ "hoy": {
+  "noticia": {
+   "titulo": "Salieron 216 millones de los ETF de bitcoin: qué significa",
+   "resumen": "En un solo día salieron unos 216 millones de dólares de los ETF de bitcoin al contado, y en diciembre ya suman unos 1.900 millones.",
+   "enlace": "https://youtube.com/shorts/2IVPZSNiDvw",
+   "fecha": "2026-12-23",
+   "hora": "08:00"
+  },
+  "interes": {
+   "titulo": "Filtración en una billetera cripto: así te van a intentar robar",
+   "resumen": "La billetera Casa avisó a sus clientes de un incidente con sus datos.",
+   "enlace": "https://youtube.com/shorts/ybZrjoKDYRQ",
+   "fecha": "2026-12-23",
+   "hora": "13:00"
+  }
+ },
+ "largo": null
+}

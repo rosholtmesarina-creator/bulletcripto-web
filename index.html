@@ -4,34 +4,279 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bullet Cripto · Cripto sin humo</title>
-<meta name="description" content="Noticias cripto verificadas y educación para operar con datos y riesgos claros. Para Latinoamérica y España.">
+<meta name="description" content="Cada día, la noticia cripto que importa y algo que te sirve para operar. Con datos verificados y los riesgos que otros no te dicen. Para Latinoamérica y España.">
+<meta name="theme-color" content="#05070A">
 <link rel="icon" href="./favicon.png">
-<link rel="stylesheet" href="./site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap">
+<link rel="stylesheet" href="./portada.css">
+<link rel="preload" href="./datos/hoy.json" as="fetch" crossorigin>
+<script type="module" src="./js/portada.js"></script>
 </head>
 <body>
-<header class="container nav"><a class="wordmark" href="./"><img src="./logo.png" alt="" width="40" height="40"><b>Bullet <span>Cripto</span></b></a></header>
-<main class="container">
-  <section class="hero">
-    <div>
-      <h1>Cripto <span>sin humo.</span></h1>
-      <p class="lead">La noticia cripto que importa y cómo operarla, con datos y riesgos.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://www.youtube.com/@BulletCripto">Ver en YouTube</a>
-        <a class="btn" href="https://www.instagram.com/bulletcripto">Instagram</a>
-        <a class="btn" href="https://www.tiktok.com/@bullet.cripto">TikTok</a>
-        <a class="btn" href="https://www.facebook.com/bulletcripto">Facebook</a>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+
+<header class="cabecera">
+  <nav class="contenedor nav" aria-label="Principal">
+    <a class="marca" href="./" aria-label="Bullet Cripto, inicio">
+      <img src="./logo.png" alt="" width="36" height="36">
+      <span>Bullet <b>Cripto</b></span>
+    </a>
+    <div class="nav-enlaces">
+      <a href="#noticias">Noticias</a>
+      <a href="#aprende">Aprende</a>
+      <a href="#antiestafa">Antiestafa</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#recursos">Recursos gratis</a>
+      <a href="#transparencia">Transparencia</a>
+    </div>
+    <div class="nav-derecha">
+      <a class="boton boton-principal boton-nav" href="https://www.youtube.com/@BulletCripto?sub_confirmation=1">Suscríbete</a>
+      <details class="menu-movil">
+        <summary aria-label="Menú"><span class="menu-icono" aria-hidden="true"></span><span class="menu-texto">Menú</span></summary>
+        <div class="menu-panel">
+          <a href="#noticias">Noticias</a>
+          <a href="#aprende">Aprende</a>
+          <a href="#antiestafa">Antiestafa</a>
+          <a href="#herramientas">Herramientas</a>
+          <a href="#recursos">Recursos gratis</a>
+          <a href="#transparencia">Transparencia</a>
+        </div>
+      </details>
+    </div>
+  </nav>
+</header>
+
+<main id="principal">
+
+<!-- 1 · Portada: la noticia y el interés del día -->
+<section class="contenedor portada">
+  <div class="portada-texto">
+    <p class="vivo"><span class="punto" aria-hidden="true"></span>2 Shorts nuevos cada día</p>
+    <h1>Cripto<br><span class="acento">sin humo.</span></h1>
+    <p class="entrada">Cada día, la noticia cripto que importa y algo que te sirve para operar. Con datos verificados y los riesgos que otros no te dicen.</p>
+    <div class="acciones">
+      <a class="boton boton-principal" href="#noticias">Ver la última noticia</a>
+      <a class="boton" href="#herramientas">Usa las herramientas</a>
+    </div>
+    <p class="firma">Bala, la voz del canal. En cripto desde 2019.</p>
+  </div>
+
+  <div id="noticias" class="hoy">
+    <article class="tarjeta-noticia" data-pieza="noticia">
+      <p class="rotulo verde"><span data-campo="cuando">Noticia de hoy</span><span data-campo="hora"></span></p>
+      <h2 data-campo="titulo">La noticia del día sale a las 08:00</h2>
+      <p class="resumen" data-campo="resumen">La noticia cripto más importante de las últimas 24 horas, traducida a qué significa para ti.</p>
+      <div class="pie-tarjeta">
+        <span class="sello" data-campo="sello">Solo noticias confirmadas con 2 fuentes</span>
+        <a class="boton boton-principal boton-chico" data-campo="enlace" href="https://www.youtube.com/@BulletCripto/shorts">Ver el Short</a>
+      </div>
+    </article>
+    <a class="tarjeta-interes" data-pieza="interes" data-campo="enlace" href="https://www.youtube.com/@BulletCripto/shorts">
+      <span class="icono-interes" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+      </span>
+      <span class="interes-texto">
+        <span class="rotulo ambar"><span data-campo="cuando">Interés de hoy</span><span data-campo="hora"></span></span>
+        <span class="interes-titulo" data-campo="titulo">Algo útil para entender u operar, a las 13:00</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- 2 · El mercado hoy, sin adornos -->
+<section class="banda-mercado" aria-labelledby="t-mercado">
+  <div class="contenedor">
+    <div class="mercado-cabeza">
+      <h2 id="t-mercado">El mercado hoy, sin adornos</h2>
+      <p class="nota-mono">Se actualiza cada 3 horas. Cada cifra con su fuente y su hora.</p>
+    </div>
+    <div class="cifras">
+      <div class="cifra" data-dato="miedo_codicia">
+        <p class="cifra-nombre">Índice de miedo y codicia</p>
+        <p class="cifra-valor" data-campo="valor">—</p>
+        <div class="medidor" aria-hidden="true"><span data-campo="aguja"></span></div>
+        <p class="cifra-fuente" data-campo="fuente">Sin dato reciente</p>
+      </div>
+      <div class="cifra" data-dato="etf">
+        <p class="cifra-nombre">Flujo de los ETF de bitcoin (1 día)</p>
+        <p class="cifra-valor" data-campo="valor">—</p>
+        <p class="cifra-detalle" data-campo="detalle">millones de dólares</p>
+        <p class="cifra-fuente" data-campo="fuente">Sin dato reciente</p>
+      </div>
+      <div class="cifra" data-dato="btc">
+        <p class="cifra-nombre">Precio de bitcoin</p>
+        <p class="cifra-valor" data-campo="valor">—</p>
+        <p class="cifra-detalle" data-campo="detalle">cambio en 24 h y distancia al máximo</p>
+        <p class="cifra-fuente" data-campo="fuente">Sin dato reciente</p>
+      </div>
+      <div class="cifra" data-dato="stablecoins">
+        <p class="cifra-nombre">Stablecoins en circulación</p>
+        <p class="cifra-valor" data-campo="valor">—</p>
+        <p class="cifra-detalle">el dinero que espera dentro de cripto</p>
+        <p class="cifra-fuente" data-campo="fuente">Sin dato reciente</p>
       </div>
     </div>
-    <img class="hero-mark" src="./logo.png" alt="Logo de Bullet Cripto: un dardo en el centro de una diana neón" width="320" height="320">
-  </section>
-  <section class="notice" aria-labelledby="aviso">
-    <h2 id="aviso">Aviso antiestafa</h2>
-    <p>Bullet Cripto nunca te escribirá por privado, WhatsApp ni Telegram para pedirte dinero u ofrecerte inversiones. Si alguien lo hace en nuestro nombre, es estafa.</p>
-  </section>
+    <p class="aclaracion">Datos para entender el contexto, no para predecir el precio.</p>
+  </div>
+</section>
+
+<!-- 3 · Los 4 pilares -->
+<section id="aprende" class="contenedor seccion" aria-labelledby="t-pilares">
+  <p class="rotulo">Qué vas a encontrar</p>
+  <h2 id="t-pilares" class="titulo-seccion">Cuatro cosas, todos los días, explicadas como a un amigo</h2>
+  <div class="pilares">
+    <article class="pilar">
+      <p class="pilar-num">01 Noticias</p>
+      <h3>Lo que pasó y qué significa para ti</h3>
+      <p>Solo noticias confirmadas con 2 fuentes. Un rumor nunca sale.</p>
+    </article>
+    <article class="pilar">
+      <p class="pilar-num">02 Aprende y opera</p>
+      <h3>Billeteras, comisiones e indicadores</h3>
+      <p>Lo que necesitas para moverte solo, con la jerga explicada.</p>
+    </article>
+    <article class="pilar">
+      <p class="pilar-num">03 Antiestafa</p>
+      <h3>Cómo reconocer la trampa antes de caer</h3>
+      <p>Patrones reales, cómo detectarlos y qué hacer.</p>
+    </article>
+    <article class="pilar">
+      <p class="pilar-num">04 Análisis de mercado</p>
+      <h3>Escenarios con condición, nunca señales</h3>
+      <p>Indicadores y contexto. Y cuando nos equivocamos, lo mostramos.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 4 · El largo de la semana -->
+<section class="contenedor seccion" aria-labelledby="t-largo" data-pieza="largo">
+  <div class="largo">
+    <a class="largo-miniatura" data-campo="enlace" href="https://www.youtube.com/@BulletCripto/videos" aria-label="Ver el video de la semana en YouTube">
+      <img src="./img/largo_semana.jpg" srcset="./img/largo_semana_640.jpg 640w, ./img/largo_semana.jpg 1280w" sizes="(max-width: 860px) 92vw, 560px" alt="" width="1280" height="720" decoding="async" loading="lazy">
+    </a>
+    <div class="largo-texto">
+      <p class="rotulo verde">Video de la semana<span data-campo="duracion"></span></p>
+      <h2 id="t-largo" class="titulo-seccion" data-campo="titulo">5 lecciones que 2026 le dejó a quien invierte en cripto</h2>
+      <p data-campo="resumen">El FOMO (el miedo a quedarte fuera), los ETF, los puentes y el restaking, los proyectos que cierran y las stablecoins. Sin predicciones.</p>
+      <a class="boton boton-principal" data-campo="enlace" href="https://www.youtube.com/@BulletCripto/videos">Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Semáforo antiestafa -->
+<section id="antiestafa" class="contenedor seccion" aria-labelledby="t-semaforo">
+  <div class="dos-columnas">
+    <div>
+      <p class="rotulo ambar">Herramienta gratis</p>
+      <h2 id="t-semaforo" class="titulo-seccion">¿Te ofrecieron un proyecto? Pásalo por el semáforo</h2>
+      <p class="entrada-chica">Cinco preguntas que separan una oportunidad de una trampa. Si alguna te hace dudar, detente antes de poner tu dinero.</p>
+      <p class="nota">Muy pronto, la checklist antiestafa gratis, con 10 señales.</p>
+    </div>
+    <div class="herramienta" data-herramienta="semaforo">
+      <noscript><p class="nota">Activa JavaScript para usar el semáforo.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Herramientas sin humo -->
+<section id="herramientas" class="contenedor seccion" aria-labelledby="t-herramientas">
+  <p class="rotulo">Herramientas sin humo</p>
+  <h2 id="t-herramientas" class="titulo-seccion">Haz las cuentas antes de que te las hagan</h2>
+  <div class="herramientas">
+    <div class="herramienta" data-herramienta="calculadora">
+      <noscript><p class="nota">Activa JavaScript para usar la calculadora.</p></noscript>
+    </div>
+    <div class="herramienta" data-herramienta="recuperacion">
+      <noscript><p class="nota">Activa JavaScript para usar la barra.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Recursos gratis -->
+<section id="recursos" class="contenedor seccion" aria-labelledby="t-recursos">
+  <p class="rotulo">Recursos gratis</p>
+  <h2 id="t-recursos" class="titulo-seccion">Llévatelos, son tuyos</h2>
+  <p class="entrada-chica">Te los mandamos por la comunidad. Sin pagar nada y sin letra chica.</p>
+  <div class="recursos">
+    <div class="recurso">
+      <p class="recurso-tipo">PDF de 1 página</p>
+      <h3>Checklist antiestafa: 10 señales antes de meter tu dinero</h3>
+      <p class="recurso-estado">Muy pronto en la comunidad</p>
+    </div>
+    <div class="recurso">
+      <p class="recurso-tipo">Guía, próximamente</p>
+      <h3>Tu primera billetera segura, paso a paso</h3>
+      <p class="recurso-estado">En preparación</p>
+    </div>
+    <div class="recurso">
+      <p class="recurso-tipo">PDF, próximamente</p>
+      <h3>Glosario sin humo: 50 palabras cripto explicadas</h3>
+      <p class="recurso-estado">En preparación</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Lo que nunca vas a ver aquí -->
+<section id="transparencia" class="contenedor seccion" aria-labelledby="t-nunca">
+  <div class="dos-columnas">
+    <div>
+      <p class="rotulo">Por qué confiar</p>
+      <h2 id="t-nunca" class="titulo-seccion">Lo que nunca vas a ver aquí</h2>
+      <p class="entrada-chica">En cripto sobran los que venden humo. Estas son nuestras reglas, a la vista de todos.</p>
+    </div>
+    <ul class="nunca">
+      <li><h3>Señales de compra o venta</h3><p>Explicamos cómo funciona algo. Qué hacer con tu dinero lo decides tú.</p></li>
+      <li><h3>Promesas de ganancia</h3><p>Ni «x100», ni «dinero fácil», ni precios como certeza.</p></li>
+      <li><h3>Preventas ni tokens propios</h3><p>No lanzamos ni promocionamos tokens. Toda colaboración se declara.</p></li>
+      <li><h3>Errores escondidos</h3><p>Cuando publiquemos escenarios, mostraremos cómo terminó cada uno.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 9 · Unirse -->
+<section id="unete" class="contenedor seccion" aria-labelledby="t-unete">
+  <div class="unete">
+    <img src="./logo.png" alt="" width="120" height="120" loading="lazy">
+    <div>
+      <h2 id="t-unete" class="titulo-seccion">Síguenos y sé el primero en tener la checklist antiestafa</h2>
+      <p>La noticia del día, el video de la semana y los recursos gratis. Nunca te escribimos primero por privado ni te pedimos dinero: si alguien lo hace en nuestro nombre, es estafa.</p>
+    </div>
+    <div class="unete-accion">
+      <!-- Telegram: el enlace se activa cuando exista el canal público (decisión de Bala, 23-dic). Correo: oculto hasta tener proveedor gratis con consentimiento y baja en un clic (Ley 29733). -->
+      <a class="boton boton-principal" href="https://www.youtube.com/@BulletCripto?sub_confirmation=1">Suscríbete en YouTube</a>
+      <p class="nota">La comunidad en Telegram abre muy pronto. Mientras tanto, todo sale primero en YouTube.</p>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="container footer">
-  <p>© 2026 Bullet Cripto. Contenido educativo, no es consejo financiero.</p>
-  <nav aria-label="Legal"><a href="./privacidad/">Privacidad</a><a href="./terminos/">Términos</a><a href="mailto:bulletcripto.oficial@gmail.com">Contacto</a></nav>
+
+<!-- 10 · Pie con el disclaimer -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie-arriba">
+      <div>
+        <p class="marca-pie">Bullet <b>Cripto</b></p>
+        <p class="disclaimer">Contenido educativo, no es consejo financiero. Haz tu propia investigación. Las criptomonedas son volátiles y puedes perder lo que inviertas.</p>
+      </div>
+      <nav class="redes" aria-label="Redes">
+        <a href="https://www.youtube.com/@BulletCripto">YouTube</a>
+        <a href="https://www.tiktok.com/@bullet.cripto">TikTok</a>
+        <a href="https://www.instagram.com/bulletcripto">Instagram</a>
+        <a href="https://www.facebook.com/bulletcripto">Facebook</a>
+      </nav>
+    </div>
+    <div class="pie-abajo">
+      <p>© 2026 Bullet Cripto. Sin humo, directo al blanco.</p>
+      <nav class="legales" aria-label="Legal">
+        <a href="./privacidad/">Privacidad</a>
+        <a href="./terminos/">Términos</a>
+        <a href="mailto:bulletcripto.oficial@gmail.com">Contacto</a>
+      </nav>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
