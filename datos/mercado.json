@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-28T22:30:13+00:00",
+ "generado": "2026-12-29T07:11:08+00:00",
  "miedo_codicia": {
-  "valor": 13,
+  "valor": 12,
   "clase": "Miedo extremo",
   "fuente": "alternative.me",
-  "hora_iso": "2026-12-28T00:00:00+00:00"
+  "hora_iso": "2026-12-29T00:00:00+00:00"
  },
  "btc": {
-  "precio_usd": 48590,
-  "cambio_24h_pct": -2.1,
-  "desde_maximo_pct": -61.5,
+  "precio_usd": 48894,
+  "cambio_24h_pct": 1.4,
+  "desde_maximo_pct": -61.2,
   "fuente": "CoinGecko",
-  "hora_iso": "2026-12-28T22:28:52.000Z"
+  "hora_iso": "2026-12-29T07:09:54.000Z"
  },
  "stablecoins": {
-  "total_usd": 280339668755.9778,
+  "total_usd": 280333204493.58887,
   "fuente": "DefiLlama",
-  "hora_iso": "2026-12-28T22:30:13+00:00"
+  "hora_iso": "2026-12-29T07:11:08+00:00"
  }
 }
