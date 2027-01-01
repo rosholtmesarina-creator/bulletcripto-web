@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T06:57:52+00:00",
+ "generado": "2027-01-01T17:26:54+00:00",
  "miedo_codicia": {
   "valor": 19,
   "clase": "Miedo extremo",
@@ -7,15 +7,15 @@
   "hora_iso": "2027-01-01T00:00:00+00:00"
  },
  "btc": {
-  "precio_usd": 49334,
-  "cambio_24h_pct": -3.3,
+  "precio_usd": 49243,
+  "cambio_24h_pct": 0.1,
   "desde_maximo_pct": -60.9,
   "fuente": "CoinGecko",
-  "hora_iso": "2027-01-01T06:56:57.000Z"
+  "hora_iso": "2027-01-01T17:25:53.000Z"
  },
  "stablecoins": {
-  "total_usd": 279775780393.1221,
+  "total_usd": 280077590521.35156,
   "fuente": "DefiLlama",
-  "hora_iso": "2027-01-01T06:57:53+00:00"
+  "hora_iso": "2027-01-01T17:26:55+00:00"
  }
 }
